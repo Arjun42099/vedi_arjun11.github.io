@@ -13,8 +13,8 @@ Useful for the process journal, and for acknowledging AI help in the report.
 -->
 
 ## 2026-12-17 — Published to Arjun's GitHub
-- **Asked for:** put the starter site on Arjun's own GitHub repository, `Arjun42099/vedi_arjun11.github.io`.
-- **Changed:** site uploaded to the repository; address settings for its GitHub Pages folder (`/vedi_arjun11.github.io/`).
+- **Asked for:** put the starter site on Arjun's own GitHub repository, with the short address https://arjun42099.github.io/ (repository renamed from `vedi_arjun11.github.io` to `Arjun42099.github.io`).
+- **Changed:** site uploaded to the repository; address settings for the short address.
 - **Arjun's decisions:** none yet.
 - **Done by:** Claude (AI)
 - **Placeholder text by Claude still on the site:** holding page and 404 page wording.
