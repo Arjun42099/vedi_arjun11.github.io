@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- GitHub Pages shows this page for any address that doesn't exist.
+       <base> makes the links below work from any folder depth.
+       If the repository is renamed, change "/personal-project/" to "/<new-name>/". -->
+  <base href="/personal-project/">
+  <title>Page not found — Personal Project</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="holding">
+  <main class="hero">
+    <div>
+      <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Error 404</p>
+      <h1>Page not found</h1>
+      <p class="lead">This page doesn’t exist. A piece is missing.</p>
+      <a class="button" href="./">Go to the home page</a>
+    </div>
+
+    <!-- Same mosaic as the home page, with one block missing -->
+    <svg class="mosaic" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+      <rect class="tile s1" style="--i:0" x="0" y="0" width="96" height="96" rx="22"/>
+      <circle class="tile s2" style="--i:1" cx="160" cy="48" r="48"/>
+      <rect class="slot" x="225" y="1" width="94" height="94" rx="21"/>
+      <path class="tile s4" style="--i:2" d="M0 208V112a96 96 0 0 1 96 96Z"/>
+      <path class="tile s3" style="--i:3" d="M112 208V160a48 48 0 0 1 96 0v48Z"/>
+      <path class="tile s1" style="--i:4" d="M320 112v96a96 96 0 0 1-96-96Z"/>
+      <path class="tile s2" style="--i:5" d="M0 224h96a96 96 0 0 1-96 96Z"/>
+      <circle class="tile ring" style="--i:6" cx="160" cy="272" r="36"/>
+      <path class="tile s2" style="--i:7" d="M224 224h96v48a48 48 0 0 1-96 0Z"/>
+    </svg>
+  </main>
+</body>
+</html>

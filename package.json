@@ -1,0 +1,11 @@
+{
+  "name": "personal-project",
+  "private": true,
+  "description": "Personal Project website: static site in docs/, hosted on GitHub Pages",
+  "scripts": {
+    "check": "node scripts/check-site.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1"
+  }
+}

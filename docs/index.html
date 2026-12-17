@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Project — coming soon</title>
+  <meta name="description" content="A Personal Project website. Coming soon.">
+  <!-- Keeps the site out of search results; people visit it by its link. See CLAUDE.md before removing. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F6F5F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="holding">
+  <main class="hero">
+    <div>
+      <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Personal Project</p>
+      <h1>Coming soon</h1>
+      <p class="lead">This website is being built. Please check back later.</p>
+    </div>
+
+    <!-- Decorative mosaic: one block keeps dropping into the empty slot, i.e. "under construction" -->
+    <svg class="mosaic" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+      <rect class="tile s1" style="--i:0" x="0" y="0" width="96" height="96" rx="22"/>
+      <circle class="tile s2" style="--i:1" cx="160" cy="48" r="48"/>
+      <rect class="slot" x="225" y="1" width="94" height="94" rx="21"/>
+      <rect class="builder s3" x="224" y="0" width="96" height="96" rx="22"/>
+      <path class="tile s4" style="--i:2" d="M0 208V112a96 96 0 0 1 96 96Z"/>
+      <path class="tile s3" style="--i:3" d="M112 208V160a48 48 0 0 1 96 0v48Z"/>
+      <path class="tile s1" style="--i:4" d="M320 112v96a96 96 0 0 1-96-96Z"/>
+      <path class="tile s2" style="--i:5" d="M0 224h96a96 96 0 0 1-96 96Z"/>
+      <circle class="tile ring" style="--i:6" cx="160" cy="272" r="36"/>
+      <path class="tile s2" style="--i:7" d="M224 224h96v48a48 48 0 0 1-96 0Z"/>
+    </svg>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year>2026</span></p>
+  </footer>
+</body>
+</html>
