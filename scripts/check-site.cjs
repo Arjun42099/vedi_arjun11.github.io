@@ -2,7 +2,7 @@
 /*
  * Site check: run before every publish.   npm install  (once per session)   then   npm run check
  *
- * Serves docs/ the way GitHub Pages does (inside /<repo-name>/) and checks every page
+ * Serves the site the way GitHub Pages does (at basePath from package.json) and checks every page
  * in light + dark mode, on desktop + phone:
  *   - accessibility audit (axe-core: WCAG 2.2 A/AA + best practice)
  *   - JavaScript errors and files that fail to load (images, CSS, fonts...)
@@ -16,25 +16,16 @@
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
-const { execSync } = require("child_process");
 const { chromium } = require("playwright");
 
 const ROOT = path.resolve(__dirname, "..");
-const SITE = path.join(ROOT, "docs");
+const SITE = ROOT;
+const TOOLING = new Set(["node_modules", "scripts", "content", ".screenshots", ".git", ".github"]);
 const CONTENT = path.join(ROOT, "content");
 const SHOTS = path.join(ROOT, ".screenshots");
 const AXE = path.join(ROOT, "node_modules", "axe-core", "axe.min.js");
 
-function repoName() {
-  try {
-    const url = execSync("git remote get-url origin", { cwd: ROOT, stdio: ["ignore", "pipe", "ignore"] }).toString().trim();
-    const m = url.match(/([^/:]+?)(?:\.git)?\/?$/);
-    if (m) return m[1];
-  } catch {}
-  return require(path.join(ROOT, "package.json")).name;
-}
-const NAME = repoName();
-const BASE = NAME.endsWith(".github.io") || fs.existsSync(path.join(SITE, "CNAME")) ? "/" : `/${NAME}/`;
+const BASE = (require(path.join(ROOT, "package.json")).config || {}).basePath || "/";
 
 const TYPES = {
   ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json",
@@ -63,7 +54,9 @@ function serve(req, res) {
   fs.createReadStream(file).pipe(res);
 }
 
+// Website files only: skips project tooling folders
 const listFiles = (dir) => fs.readdirSync(dir, { withFileTypes: true })
+  .filter((d) => !TOOLING.has(d.name))
   .flatMap((d) => (d.isDirectory() ? listFiles(path.join(dir, d.name)) : [path.join(dir, d.name)]));
 const pageKey = (p) => (p.endsWith("/") ? p + "index.html" : path.extname(p) ? p : p + ".html");
 const norm = (s) => s.replace(/\s+/g, " ").trim();
@@ -151,7 +144,7 @@ const norm = (s) => s.replace(/\s+/g, " ").trim();
     const resp = await page.goto(origin + BASE + "no-such-page/deeper/", { waitUntil: "networkidle" });
     const baseHref = await page.evaluate(() => new URL(document.baseURI).pathname);
     if (resp.status() !== 404) problems.push("404 page: missing pages should return status 404");
-    if (baseHref !== BASE) problems.push(`404 page: <base href> is "${baseHref}" but must be "${BASE}" (docs/404.html)`);
+    if (baseHref !== BASE) problems.push(`404 page: <base href> is "${baseHref}" but must be "${BASE}" (404.html)`);
     if (failed.length) problems.push(`404 page: files fail to load from a deep address: ${failed.join(", ")}`);
     await ctx.close();
   }
@@ -161,7 +154,7 @@ const norm = (s) => s.replace(/\s+/g, " ").trim();
   // Arjun's text: every line in content/*.txt must be on the site, unchanged
   const jsonStrings = [];
   const collect = (v) => (typeof v === "string" ? jsonStrings.push(v) : v && typeof v === "object" && Object.values(v).forEach(collect));
-  for (const f of listFiles(SITE).filter((f) => f.endsWith(".json"))) {
+  for (const f of fs.existsSync(path.join(SITE, "data")) ? listFiles(path.join(SITE, "data")).filter((n) => n.endsWith(".json")) : []) {
     try { collect(JSON.parse(fs.readFileSync(f, "utf8"))); } catch (e) { problems.push(`${path.relative(ROOT, f)}: invalid JSON (${e.message})`); }
   }
   const haystack = norm([...corpus, ...jsonStrings].join("\n"));

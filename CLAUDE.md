@@ -13,19 +13,19 @@ A student's website for the IB MYP Personal Project. **Arjun** is the student an
 - Formatting is design and is fine (headings, paragraphs, lists, cards, tabs, accordions), as long as every word stays, in his order.
 - No CSS that alters how his words look: no `text-transform`, no `hyphens: auto`, no truncation (`text-overflow: ellipsis`, `line-clamp`). The check enforces this.
 - Text the site needs that he hasn't written (menu labels, buttons, page titles, image alt text, form labels): suggest options and use only what he picks. List anything still pending as "placeholder by Claude" in the dev log.
-- **Workflow:** first save his text, unchanged, to `content/<page>.txt`; then build. `npm run check` fails if any line is missing or altered on the site. Text for interactive features (quiz questions etc.) goes in `docs/data/*.json`, not inside JavaScript, so the check can see it.
+- **Workflow:** first save his text, unchanged, to `content/<page>.txt`; then build. `npm run check` fails if any line is missing or altered on the site. Text for interactive features (quiz questions etc.) goes in `data/*.json`, not inside JavaScript, so the check can see it.
 
 ## Rule 2 — Design
-- Modern, clean, confident: generous space, strong type hierarchy, one accent colour plus the shape palette. Design tokens are at the top of `docs/css/style.css`; restyle there.
+- Modern, clean, confident: generous space, strong type hierarchy, one accent colour plus the shape palette. Design tokens are at the top of `css/style.css`; restyle there.
 - Mobile-first: must look right from 360 px phones to wide screens. Light and dark mode both work through the tokens.
 - WCAG 2.2 AA: semantic HTML (`header`, `nav`, `main`, `footer`, one `h1`, headings in order), contrast at least 4.5:1, full keyboard use with visible focus, `alt` text on meaningful images (`alt=""` on decorative ones), labels on form fields, nothing conveyed by colour alone, respect `prefers-reduced-motion`.
 - For bigger design decisions, show Arjun 2–3 options as screenshots and let him choose.
 
 ## Rule 3 — Tech
 - Plain HTML, CSS and JavaScript. No frameworks, no build step: Arjun should be able to read and explain every file.
-- The website is the `docs/` folder (GitHub Pages publishes only that). Everything else is project tooling.
-- **Relative links only** (`about.html`, `css/style.css`), never starting with `/`: the site lives in a sub-folder (`/<repo-name>/`).
-- Fonts are self-hosted in `docs/fonts/` (no Google Fonts links, for visitor privacy). Images go in `docs/images/`, compressed (aim under 300 KB; WebP/JPEG for photos, SVG for icons).
+- The website is `index.html`, `404.html` (plus any new pages) and the `css/`, `js/`, `fonts/`, `images/`, `data/` folders, all at the top level. `content/`, `scripts/` and the `.md` files are project tooling (also public, as the repo is public).
+- **Relative links only** (`about.html`, `css/style.css`), never starting with `/`, so the site keeps working if it is ever moved into a sub-folder.
+- Fonts are self-hosted in `fonts/` (no Google Fonts links, for visitor privacy). Images go in `images/`, compressed (aim under 300 KB; WebP/JPEG for photos, SVG for icons).
 - Images and media must be Arjun's own or properly licensed, and credited on the page. Never hot-link from other sites.
 - GitHub Pages can't run server code or store data, so interactivity runs in the browser. To collect visitors' answers, embed a form Arjun creates (e.g. Microsoft Forms with his school account); don't build a back end.
 - The repo is public: no secrets, API keys or personal data.
@@ -45,9 +45,9 @@ A student's website for the IB MYP Personal Project. **Arjun** is the student an
 - `<meta name="robots" content="noindex">` keeps the site out of search engines; people reach it by its link. Remove it only if Arjun asks.
 
 ## Hosting
-- GitHub Pages: branch `main`, folder `/docs`.
+- GitHub Pages user site: the repo is named `<username>.github.io`, published automatically from branch `main`, root folder.
 - Live site: _(added once published)_
-- If the repo is renamed, update `<base href>` in `docs/404.html` and `name` in `package.json`.
+- If the site ever moves into a sub-folder (a repo with another name), update `<base href>` in `404.html` and `config.basePath` in `package.json`.
 
 ## Academic integrity
 The IB requires AI help to be acknowledged. `DEVLOG.md` records what Arjun asked for and what Claude did; remind him he can cite it in his report.

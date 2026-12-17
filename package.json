@@ -1,7 +1,10 @@
 {
   "name": "personal-project",
   "private": true,
-  "description": "Personal Project website: static site in docs/, hosted on GitHub Pages",
+  "description": "Personal Project website: static site, hosted on GitHub Pages",
+  "config": {
+    "basePath": "/"
+  },
   "scripts": {
     "check": "node scripts/check-site.cjs"
   },
