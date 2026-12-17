@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frontal lobe — The Brain Explained</title>
+  <meta name="description" content="Frontal lobe: anatomy, location, interactions with other parts of the brain, and a disease spotlight.">
+  <!-- Keeps the site out of search results; people visit it by its link. See CLAUDE.md before removing. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111C2D" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Runs before the page is shown: applies the visitor's saved accessibility settings
+       (so there is no flash), and picks the slide direction for the lobe journey. */
+    (function () {
+      var d = document.documentElement;
+      d.className = d.className.replace("no-js", "js");
+      try {
+        var s = JSON.parse(localStorage.getItem("tbe-settings") || "{}");
+        if (s.theme === "light" || s.theme === "dark") d.setAttribute("data-theme", s.theme);
+        if (s.text) d.style.setProperty("--text-scale", s.text);
+        if (s.easy) d.setAttribute("data-easy", "");
+        if (s.motion) d.setAttribute("data-motion", "reduce");
+      } catch (e) {}
+      window.addEventListener("pagereveal", function (e) {
+        var vt = e.viewTransition;
+        if (!vt) return;
+        if (d.hasAttribute("data-motion")) { vt.skipTransition(); return; }
+        if (!vt.types || !window.navigation || !navigation.activation || !navigation.activation.from) return;
+        var order = ["frontal-lobe", "temporal-lobe", "parietal-lobe", "occipital-lobe"];
+        var at = function (u) { for (var i = 0; i < order.length; i++) if (u && u.indexOf("/" + order[i] + ".html") > -1) return i; return -1; };
+        var a = at(navigation.activation.from.url), b = at(location.href);
+        if (a > -1 && b > -1 && a !== b) vt.types.add(b > a ? "forward" : "backward");
+      });
+    })();
+  </script>
+  <script src="js/main.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide site-header__inner">
+      <a class="brand" href="./"><svg class="brand__logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="logo-bg" width="64" height="64" rx="16"/><g transform="translate(1.35 7.2) scale(0.1412)"><path class="logo-brain" d="M222,210 C213,221 207,236 209,250 C211,263 221,271 227,283 L231,318 L254,318 L256,285 C258,271 268,259 270,244 L268,210 Z"/><path class="logo-brain" d="M254,222 C256,199 296,190 339,195 C370,198 390,214 386,240 C382,265 346,281 305,277 C276,274 252,257 254,222 Z"/><path class="logo-brain" d="M46,146 C40,90 110,34 226,33 C262,32 296,36 318,46 C358,62 392,106 394,156 C394,180 372,198 348,205 C300,222 230,228 185,222 C160,219 138,212 140,199 C142,186 150,180 160,178 C130,182 90,180 70,172 C56,166 48,158 46,146 Z"/><path class="logo-line" d="M226,40 C214,74 210,118 199,163 M160,178 C188,168 230,150 262,140"/></g></svg><span>The Brain Explained</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="./">Home</a></li>
+          <li class="has-sub">
+            <button class="nav-sub-toggle is-current" type="button" aria-expanded="false" aria-controls="sub-parts">Brain parts<svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="nav-sub" id="sub-parts">
+              <div class="nav-sub__group">
+                <p class="nav-sub__title">The four lobes</p>
+                <ol>
+                <li><a href="frontal-lobe.html" aria-current="page" style="--c: var(--frontal); --c-ink: var(--frontal-ink)"><span class="num" aria-hidden="true">1</span>Frontal lobe</a></li>
+                <li><a href="temporal-lobe.html" style="--c: var(--temporal); --c-ink: var(--temporal-ink)"><span class="num" aria-hidden="true">2</span>Temporal lobe</a></li>
+                <li><a href="parietal-lobe.html" style="--c: var(--parietal); --c-ink: var(--parietal-ink)"><span class="num num--dark" aria-hidden="true">3</span>Parietal lobe</a></li>
+                <li><a href="occipital-lobe.html" style="--c: var(--occipital); --c-ink: var(--occipital-ink)"><span class="num" aria-hidden="true">4</span>Occipital lobe</a></li>
+                </ol>
+              </div>
+              <div class="nav-sub__group nav-sub__group--apart">
+                <p class="nav-sub__title">Beyond the cerebrum</p>
+                <ul>
+                <li><a href="cerebellum.html" style="--c: var(--cerebellum); --c-ink: var(--cerebellum-ink)"><span class="swatch" aria-hidden="true"></span>Cerebellum</a></li>
+                <li><a href="brainstem.html" style="--c: var(--brainstem); --c-ink: var(--brainstem-ink)"><span class="swatch" aria-hidden="true"></span>Brainstem</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="has-sub">
+            <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-test">Test yourself<svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="nav-sub nav-sub--small" id="sub-test">
+              <div class="nav-sub__group">
+                <ul>
+                <li><a href="quiz.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1.1.9-1.1 1.6v.4M12 16.8h.01"/></svg>Quiz</a></li>
+                <li><a href="label-the-brain.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg>Label the brain</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <button class="a11y-toggle" type="button" aria-expanded="false" aria-controls="a11y-panel"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.6 7-1.6M12 10.1V14.5M8.5 21l3.5-6.5 3.5 6.5"/></svg><span class="a11y-toggle__label">Accessibility</span></button>
+      <div class="a11y-panel" id="a11y-panel" role="dialog" aria-labelledby="a11y-title" hidden>
+        <button class="icon-button a11y-panel__close" type="button" data-a11y-close aria-label="Close accessibility settings"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <h2 id="a11y-title">Accessibility</h2>
+        <p class="a11y-panel__intro">Change how this website looks and sounds. Your choices are saved on this device.</p>
+        <div class="a11y-row" role="group" aria-labelledby="a11y-size">
+          <span class="a11y-row__label" id="a11y-size">Text size</span>
+          <div class="seg">
+            <button type="button" data-text-size="1" aria-pressed="true">100%</button>
+            <button type="button" data-text-size="1.15" aria-pressed="false">115%</button>
+            <button type="button" data-text-size="1.3" aria-pressed="false">130%</button>
+            <button type="button" data-text-size="1.5" aria-pressed="false">150%</button>
+          </div>
+        </div>
+        <fieldset class="a11y-row">
+          <legend>Colours</legend>
+          <div class="seg">
+            <label><input type="radio" name="theme" value="auto" checked>Device</label>
+            <label><input type="radio" name="theme" value="light">Light</label>
+            <label><input type="radio" name="theme" value="dark">Dark</label>
+          </div>
+        </fieldset>
+        <label class="switch">Easier reading (more space) <input type="checkbox" data-setting="easy"></label>
+        <label class="switch">Reduce motion <input type="checkbox" data-setting="motion"></label>
+        <button class="button button--ghost" type="button" data-read-aloud data-label-stop="Stop reading" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L13 5v14l-5.5-4.5H4Z"/><path d="M16.5 8.8a4.6 4.6 0 0 1 0 6.4M19 6.3a8.2 8.2 0 0 1 0 11.4"/></svg><span>Read this page aloud</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="part-hero part-hero--lobe" style="--c: var(--frontal); --c-ink: var(--frontal-ink)">
+      <div class="container-wide">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="./#lobes">The four lobes</a></li><li aria-current="page">Frontal lobe</li></ol></nav>
+        <div class="part-hero__grid">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>The cerebrum · Lobe 1 of 4</p>
+            <h1>Frontal lobe</h1>
+            <p class="placeholder"><strong>Placeholder:</strong> a short introduction to the frontal lobe.</p>
+          </div>
+          <figure class="part-hero__locator">
+            <svg class="brain-map brain-map--locator" viewBox="30 20 380 304" aria-hidden="true" focusable="false">
+      <g class="brain-map__part is-dim" data-part="brainstem" style="--c: var(--brainstem)"><path class="brain-map__shape" d="M222,210 C213,221 207,236 209,250 C211,263 221,271 227,283 L231,318 L254,318 L256,285 C258,271 268,259 270,244 L268,210 Z"/><path class="brain-map__groove" d="M211,242 C226,238 250,238 268,242"/><path class="brain-map__groove" d="M211,256 C226,252 248,252 266,256"/></g>
+      <g class="brain-map__part is-dim" data-part="cerebellum" style="--c: var(--cerebellum)"><path class="brain-map__shape" d="M254,222 C256,199 296,190 339,195 C370,198 390,214 386,240 C382,265 346,281 305,277 C276,274 252,257 254,222 Z"/><path class="brain-map__groove" d="M266,224 C292,212 334,212 378,222"/><path class="brain-map__groove" d="M262,240 C294,230 338,230 382,240"/><path class="brain-map__groove" d="M268,256 C298,248 338,248 374,256"/><path class="brain-map__groove" d="M284,269 C306,265 334,265 358,269"/></g>
+      <g class="brain-map__part is-current" data-part="frontal" style="--c: var(--frontal)"><path class="brain-map__shape" d="M46,146 C40,90 110,34 226,33 C214,74 210,118 199,163 C188,168 175,173 160,178 C130,182 90,180 70,172 C56,166 48,158 46,146 Z"/><path class="brain-map__groove" d="M66,112 C96,84 140,70 192,66"/><path class="brain-map__groove" d="M74,142 C108,124 150,114 196,108"/><path class="brain-map__groove" d="M213,46 C204,80 198,114 191,152"/><path class="brain-map__groove" d="M98,160 C118,150 140,146 162,148"/></g>
+      <g class="brain-map__part is-dim" data-part="parietal" style="--c: var(--parietal)"><path class="brain-map__shape" d="M226,33 C262,32 296,36 318,46 C326,80 334,118 337,150 C310,146 285,138 262,140 C242,148 220,154 199,163 C210,118 214,74 226,33 Z"/><path class="brain-map__groove" d="M240,42 C232,76 228,112 222,150"/><path class="brain-map__groove" d="M244,100 C266,92 290,94 318,106"/><path class="brain-map__groove" d="M262,62 C276,70 292,72 312,66"/><path class="brain-map__groove" d="M268,128 C286,122 306,126 326,132"/></g>
+      <g class="brain-map__part is-dim" data-part="occipital" style="--c: var(--occipital)"><path class="brain-map__shape" d="M318,46 C358,62 392,106 394,156 C394,180 372,198 348,205 C345,190 340,172 337,150 C334,118 326,80 318,46 Z"/><path class="brain-map__groove" d="M344,86 C358,106 368,130 371,160"/><path class="brain-map__groove" d="M338,128 C350,150 356,170 354,192"/><path class="brain-map__groove" d="M352,74 C368,86 380,104 386,126"/></g>
+      <g class="brain-map__part is-dim" data-part="temporal" style="--c: var(--temporal)"><path class="brain-map__shape" d="M160,178 C175,173 188,168 199,163 C220,154 242,148 262,140 C285,138 310,146 337,150 C340,172 345,190 348,205 C300,222 230,228 185,222 C160,219 138,212 140,199 C142,186 150,180 160,178 Z"/><path class="brain-map__groove" d="M176,196 C210,188 250,176 300,168 C314,166 326,168 334,172"/><path class="brain-map__groove" d="M190,212 C230,208 272,200 336,190"/><path class="brain-map__groove" d="M160,192 C168,190 174,190 180,190"/></g>
+    </svg>
+            <figcaption>Frontal lobe, seen from the left</figcaption>
+          </figure>
+        </div>
+        <nav class="lobe-stepper" aria-label="Lobe journey">
+          <p class="lobe-stepper__label">The lobe journey</p>
+          <ol>
+            <li class="" style="--c: var(--frontal); --c-ink: var(--frontal-ink)"><a href="frontal-lobe.html" aria-current="step"><span class="step-num">Lobe 1</span><span class="step-name">Frontal lobe</span></a></li>
+            <li class="" style="--c: var(--temporal); --c-ink: var(--temporal-ink)"><a href="temporal-lobe.html"><span class="step-num">Lobe 2</span><span class="step-name">Temporal lobe</span></a></li>
+            <li class="" style="--c: var(--parietal); --c-ink: var(--parietal-ink)"><a href="parietal-lobe.html"><span class="step-num">Lobe 3</span><span class="step-name">Parietal lobe</span></a></li>
+            <li class="" style="--c: var(--occipital); --c-ink: var(--occipital-ink)"><a href="occipital-lobe.html"><span class="step-num">Lobe 4</span><span class="step-name">Occipital lobe</span></a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <div class="container-wide part-layout" style="--c: var(--frontal); --c-ink: var(--frontal-ink)">
+        <aside class="toc">
+          <div class="toc__inner">
+            <nav aria-label="On this page">
+              <h2>On this page</h2>
+              <ol>
+                <li><a href="#anatomy"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>Anatomy</a></li>
+                <li><a href="#location"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Location</a></li>
+                <li><a href="#interactions"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.9 7.6-3.8M8.2 13.1l7.6 3.8"/></svg>Interactions with other parts</a></li>
+                <li><a href="#disease"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2.2-5.5 4.3 11 2.3-5.5H21"/></svg>Disease spotlight</a></li>
+                <li><a href="#diagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m6.5 16 3.5-3.5 3 3 2.2-2.2 2.8 2.7"/><circle cx="9" cy="9" r="1.5"/></svg>Labelled diagram</a></li>
+                <li><a href="#test"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1.1.9-1.1 1.6v.4M12 16.8h.01"/></svg>Test yourself</a></li>
+              </ol>
+            </nav>
+          </div>
+        </aside>
+        <div class="prose" data-glossary-scope>
+          <section id="anatomy" aria-labelledby="anatomy-title">
+            <h2 id="anatomy-title"><span class="section-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span>Anatomy</h2>
+            <p class="placeholder"><strong>Placeholder:</strong> Arjun’s research on the anatomy of the frontal lobe will go here: its structure and the smaller parts inside it, such as Broca’s area.</p>
+          </section>
+          <section id="location" aria-labelledby="location-title">
+            <h2 id="location-title"><span class="section-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Location</h2>
+            <p class="placeholder"><strong>Placeholder:</strong> where the frontal lobe is in the brain, and what is around it.</p>
+          </section>
+          <section id="interactions" aria-labelledby="interactions-title">
+            <h2 id="interactions-title"><span class="section-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.9 7.6-3.8M8.2 13.1l7.6 3.8"/></svg></span>Interactions with other parts</h2>
+            <p class="placeholder"><strong>Placeholder:</strong> how the frontal lobe works with other parts of the brain.</p>
+          </section>
+          <section id="disease" class="disease-card" aria-labelledby="disease-title">
+            <h2 id="disease-title"><span class="section-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2.2-5.5 4.3 11 2.3-5.5H21"/></svg></span>Disease spotlight</h2>
+            <p class="placeholder"><strong>Placeholder:</strong> the disease Arjun has chosen: what it does to the frontal lobe, its symptoms and how it is treated.</p>
+          </section>
+          <section id="diagram" aria-labelledby="diagram-title">
+            <h2 id="diagram-title"><span class="section-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m6.5 16 3.5-3.5 3 3 2.2-2.2 2.8 2.7"/><circle cx="9" cy="9" r="1.5"/></svg></span>Labelled diagram</h2>
+            <figure class="diagram-frame">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m6.5 16 3.5-3.5 3 3 2.2-2.2 2.8 2.7"/><circle cx="9" cy="9" r="1.5"/></svg>
+              <p><strong>Labelled diagram coming soon.</strong></p>
+              <p>Placeholder: Arjun’s labelled diagram of the frontal lobe will go here. You will be able to click the labels to learn about each smaller part.</p>
+            </figure>
+          </section>
+          <section id="test" aria-labelledby="test-title">
+            <h2 id="test-title"><span class="section-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1.1.9-1.1 1.6v.4M12 16.8h.01"/></svg></span>Test yourself</h2>
+            <div class="quiz" data-quiz data-src="data/quiz.json" data-topic="frontal" style="--c: var(--frontal); --c-ink: var(--frontal-ink)">
+              <noscript><p>The quiz needs JavaScript. You can also try the <a href="quiz.html">full quiz</a>.</p></noscript>
+            </div>
+          </section>
+        </div>
+    </div>
+
+    <nav class="move-on" aria-label="Next lobe">
+      <div class="container-wide move-on__inner">
+        <a class="move-on__next" href="temporal-lobe.html" style="--next: var(--temporal)">
+          <span class="move-on__kicker">Next: lobe 2 of 4</span>
+          <span class="move-on__title">Move on<small>Temporal lobe</small></span>
+          <span class="move-on__map"><svg class="brain-map brain-map--locator brain-map--on-dark" viewBox="30 20 380 304" aria-hidden="true" focusable="false">
+      <g class="brain-map__part is-dim" data-part="brainstem" style="--c: var(--brainstem)"><path class="brain-map__shape" d="M222,210 C213,221 207,236 209,250 C211,263 221,271 227,283 L231,318 L254,318 L256,285 C258,271 268,259 270,244 L268,210 Z"/><path class="brain-map__groove" d="M211,242 C226,238 250,238 268,242"/><path class="brain-map__groove" d="M211,256 C226,252 248,252 266,256"/></g>
+      <g class="brain-map__part is-dim" data-part="cerebellum" style="--c: var(--cerebellum)"><path class="brain-map__shape" d="M254,222 C256,199 296,190 339,195 C370,198 390,214 386,240 C382,265 346,281 305,277 C276,274 252,257 254,222 Z"/><path class="brain-map__groove" d="M266,224 C292,212 334,212 378,222"/><path class="brain-map__groove" d="M262,240 C294,230 338,230 382,240"/><path class="brain-map__groove" d="M268,256 C298,248 338,248 374,256"/><path class="brain-map__groove" d="M284,269 C306,265 334,265 358,269"/></g>
+      <g class="brain-map__part is-dim" data-part="frontal" style="--c: var(--frontal)"><path class="brain-map__shape" d="M46,146 C40,90 110,34 226,33 C214,74 210,118 199,163 C188,168 175,173 160,178 C130,182 90,180 70,172 C56,166 48,158 46,146 Z"/><path class="brain-map__groove" d="M66,112 C96,84 140,70 192,66"/><path class="brain-map__groove" d="M74,142 C108,124 150,114 196,108"/><path class="brain-map__groove" d="M213,46 C204,80 198,114 191,152"/><path class="brain-map__groove" d="M98,160 C118,150 140,146 162,148"/></g>
+      <g class="brain-map__part is-dim" data-part="parietal" style="--c: var(--parietal)"><path class="brain-map__shape" d="M226,33 C262,32 296,36 318,46 C326,80 334,118 337,150 C310,146 285,138 262,140 C242,148 220,154 199,163 C210,118 214,74 226,33 Z"/><path class="brain-map__groove" d="M240,42 C232,76 228,112 222,150"/><path class="brain-map__groove" d="M244,100 C266,92 290,94 318,106"/><path class="brain-map__groove" d="M262,62 C276,70 292,72 312,66"/><path class="brain-map__groove" d="M268,128 C286,122 306,126 326,132"/></g>
+      <g class="brain-map__part is-dim" data-part="occipital" style="--c: var(--occipital)"><path class="brain-map__shape" d="M318,46 C358,62 392,106 394,156 C394,180 372,198 348,205 C345,190 340,172 337,150 C334,118 326,80 318,46 Z"/><path class="brain-map__groove" d="M344,86 C358,106 368,130 371,160"/><path class="brain-map__groove" d="M338,128 C350,150 356,170 354,192"/><path class="brain-map__groove" d="M352,74 C368,86 380,104 386,126"/></g>
+      <g class="brain-map__part is-current" data-part="temporal" style="--c: var(--temporal)"><path class="brain-map__shape" d="M160,178 C175,173 188,168 199,163 C220,154 242,148 262,140 C285,138 310,146 337,150 C340,172 345,190 348,205 C300,222 230,228 185,222 C160,219 138,212 140,199 C142,186 150,180 160,178 Z"/><path class="brain-map__groove" d="M176,196 C210,188 250,176 300,168 C314,166 326,168 334,172"/><path class="brain-map__groove" d="M190,212 C230,208 272,200 336,190"/><path class="brain-map__groove" d="M160,192 C168,190 174,190 180,190"/></g>
+    </svg></span>
+          <span class="move-on__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="move-on__back" href="./"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to the 3D brain</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide site-footer__grid">
+      <div class="site-footer__about">
+        <a class="brand" href="./"><svg class="brand__logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="logo-bg" width="64" height="64" rx="16"/><g transform="translate(1.35 7.2) scale(0.1412)"><path class="logo-brain" d="M222,210 C213,221 207,236 209,250 C211,263 221,271 227,283 L231,318 L254,318 L256,285 C258,271 268,259 270,244 L268,210 Z"/><path class="logo-brain" d="M254,222 C256,199 296,190 339,195 C370,198 390,214 386,240 C382,265 346,281 305,277 C276,274 252,257 254,222 Z"/><path class="logo-brain" d="M46,146 C40,90 110,34 226,33 C262,32 296,36 318,46 C358,62 392,106 394,156 C394,180 372,198 348,205 C300,222 230,228 185,222 C160,219 138,212 140,199 C142,186 150,180 160,178 C130,182 90,180 70,172 C56,166 48,158 46,146 Z"/><path class="logo-line" d="M226,40 C214,74 210,118 199,163 M160,178 C188,168 230,150 262,140"/></g></svg><span>The Brain Explained</span></a>
+        <p>An interactive guide to six major structures of the brain. An IB MYP Personal Project.</p>
+        <p class="footer-disclaimer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3Z"/><path d="M12 8v5M12 16h.01"/></svg><span>For learning only. This website does not give medical advice.</span></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <div>
+          <h2>The four lobes</h2>
+          <ol>
+            <li><a href="frontal-lobe.html"><span class="swatch" style="--c: var(--frontal)" aria-hidden="true"></span>Frontal lobe</a></li>
+            <li><a href="temporal-lobe.html"><span class="swatch" style="--c: var(--temporal)" aria-hidden="true"></span>Temporal lobe</a></li>
+            <li><a href="parietal-lobe.html"><span class="swatch" style="--c: var(--parietal)" aria-hidden="true"></span>Parietal lobe</a></li>
+            <li><a href="occipital-lobe.html"><span class="swatch" style="--c: var(--occipital)" aria-hidden="true"></span>Occipital lobe</a></li>
+          </ol>
+        </div>
+        <div>
+          <h2>Beyond the cerebrum</h2>
+          <ul>
+            <li><a href="cerebellum.html"><span class="swatch" style="--c: var(--cerebellum)" aria-hidden="true"></span>Cerebellum</a></li>
+            <li><a href="brainstem.html"><span class="swatch" style="--c: var(--brainstem)" aria-hidden="true"></span>Brainstem</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="./#explore">3D brain</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="label-the-brain.html">Label the brain</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Project</h2>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="container-wide site-footer__base">
+      <p>© <span data-year>2026</span> The Brain Explained</p>
+      <p>Made with HTML, CSS and JavaScript</p>
+    </div>
+  </footer>
+</body>
+</html>

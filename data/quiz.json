@@ -1,0 +1,192 @@
+{
+  "ui": {
+    "topicsLabel": "Choose a topic",
+    "allTopics": "All topics",
+    "progress": "Question {n} of {total}",
+    "correct": "Correct!",
+    "wrong": "Not quite.",
+    "rightAnswer": "The right answer is: {answer}",
+    "yourPick": "Your answer",
+    "rightPick": "Right answer",
+    "next": "Next question",
+    "finish": "See my score",
+    "scoreTitle": "Your score",
+    "score": "{score} / {total}",
+    "scoreText": "You got {score} out of {total} questions right.",
+    "again": "Try again",
+    "empty": "There are no questions for this topic yet.",
+    "fullQuiz": "Try the full quiz"
+  },
+  "topics": [
+    {
+      "id": "frontal",
+      "name": "Frontal lobe"
+    },
+    {
+      "id": "temporal",
+      "name": "Temporal lobe"
+    },
+    {
+      "id": "parietal",
+      "name": "Parietal lobe"
+    },
+    {
+      "id": "occipital",
+      "name": "Occipital lobe"
+    },
+    {
+      "id": "cerebellum",
+      "name": "Cerebellum"
+    },
+    {
+      "id": "brainstem",
+      "name": "Brainstem"
+    }
+  ],
+  "questions": [
+    {
+      "topic": "frontal",
+      "question": "Placeholder question 1 about the frontal lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 0,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "frontal",
+      "question": "Placeholder question 2 about the frontal lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 2,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "temporal",
+      "question": "Placeholder question 1 about the temporal lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 0,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "temporal",
+      "question": "Placeholder question 2 about the temporal lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 2,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "parietal",
+      "question": "Placeholder question 1 about the parietal lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 0,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "parietal",
+      "question": "Placeholder question 2 about the parietal lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 2,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "occipital",
+      "question": "Placeholder question 1 about the occipital lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 0,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "occipital",
+      "question": "Placeholder question 2 about the occipital lobe. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 2,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "cerebellum",
+      "question": "Placeholder question 1 about the cerebellum. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 0,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "cerebellum",
+      "question": "Placeholder question 2 about the cerebellum. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 2,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "brainstem",
+      "question": "Placeholder question 1 about the brainstem. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 0,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    },
+    {
+      "topic": "brainstem",
+      "question": "Placeholder question 2 about the brainstem. Arjun will write the real questions.",
+      "options": [
+        "Placeholder answer A",
+        "Placeholder answer B",
+        "Placeholder answer C",
+        "Placeholder answer D"
+      ],
+      "answer": 2,
+      "explanation": "Placeholder: a short explanation of the right answer."
+    }
+  ]
+}

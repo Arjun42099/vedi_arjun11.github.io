@@ -1,0 +1,28 @@
+{
+  "ui": {
+    "close": "Close",
+    "more": "See all words in the glossary"
+  },
+  "terms": [
+    {
+      "term": "Broca’s area",
+      "match": [
+        "Broca’s area",
+        "Broca's area"
+      ],
+      "definition": "Placeholder: Arjun’s definition of Broca’s area will go here."
+    },
+    {
+      "term": "Cerebrum",
+      "definition": "Placeholder: Arjun’s definition of the cerebrum will go here."
+    },
+    {
+      "term": "Cortex",
+      "definition": "Placeholder: Arjun’s definition of the cortex will go here."
+    },
+    {
+      "term": "Neuron",
+      "definition": "Placeholder: Arjun’s definition of a neuron will go here."
+    }
+  ]
+}

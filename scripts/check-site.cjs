@@ -111,7 +111,7 @@ const norm = (s) => s.replace(/\s+/g, " ").trim();
               ...[...document.querySelectorAll("[alt],[aria-label],[title],[placeholder]")]
                 .flatMap((el) => ["alt", "aria-label", "title", "placeholder"].map((a) => el.getAttribute(a) || ""))].join("\n"),
             ids: [...document.querySelectorAll("[id]")].map((el) => el.id),
-            links: [...document.querySelectorAll("a[href]")].map((a) => a.href),
+            links: [...document.querySelectorAll("a[href]")].map((a) => new URL(a.getAttribute("href"), document.baseURI).href), // works for SVG links too
           }));
           corpus.push(info.text);
           ids.set(pageKey(new URL(url).pathname), new Set(info.ids));

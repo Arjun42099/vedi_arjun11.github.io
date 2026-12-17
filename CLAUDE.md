@@ -40,6 +40,38 @@ A student's website for the IB MYP Personal Project. **Arjun** is the student an
 6. Commit and push to `main`. The site is live about a minute later.
 7. Tell Arjun in plain language what changed and why, with the live link. Offer to explain how it works: he may need to describe it in his report.
 
+## The website: The Brain Explained
+Arjun's project covers six major structures of the brain. For each one: anatomy, location, interactions with other parts, and one disease.
+
+**Pages**
+- `index.html`: home. Introduction, the 3D brain (click a part to open its page), "The lobe journey", "Cerebellum and brainstem", "Test yourself".
+- **The lobe journey**, always in this order: `frontal-lobe.html` → `temporal-lobe.html` → `parietal-lobe.html` → `occipital-lobe.html`. Each page shows a "Lobe N of 4" stepper under the title and ends with a large "Move on" link to the next lobe; the occipital page ends the journey instead. Arjun asked for this order and these links.
+- **Beyond the cerebrum**: `cerebellum.html` and `brainstem.html`. These are deliberately styled apart (dark hero, "Beyond the cerebrum" label, no stepper or "Move on" chain). Arjun asked for them to feel separate.
+- Every structure page has the same sections: `#anatomy`, `#location`, `#interactions`, `#disease`, `#diagram`, `#test` (a short quiz for that part).
+- `quiz.html` (every question, with a topic filter; `quiz.html?topic=frontal` opens one topic), `label-the-brain.html` (drag-and-drop game), `glossary.html`, `about.html`, `feedback.html` (waits for Arjun's form), `404.html`.
+
+**Parts**: these ids are used in file names, `data-part` attributes, the quiz and the CSS colour tokens (`--frontal`, `--frontal-ink`, …). The colours are the Okabe–Ito palette, chosen so people with colour blindness can tell the parts apart. Parts always carry a name or number as well as a colour.
+
+| id | Name | Colour |
+|---|---|---|
+| `frontal` | Frontal lobe | `#0072B2` |
+| `temporal` | Temporal lobe | `#009E73` |
+| `parietal` | Parietal lobe | `#E69F00` |
+| `occipital` | Occipital lobe | `#D55E00` |
+| `cerebellum` | Cerebellum | `#CC79A7` |
+| `brainstem` | Brainstem | `#56B4E9` |
+
+**Editing**
+- Pages are plain HTML, edited directly (no templates). The header, footer and accessibility panel are repeated on every page: change them on all pages at once and keep them identical.
+- Arjun's research replaces the `<p class="placeholder">` blocks. Save it to `content/<page>.txt` first (for example `content/frontal-lobe.txt`).
+- Quiz questions are in `data/quiz.json`. Each one is `{ "topic": "<part id>", "question": "…", "options": ["…", "…"], "answer": <index of the right option, starting at 0>, "explanation": "…" }`. `ui` holds the quiz's buttons and messages.
+- Glossary words are in `data/glossary.json`: `{ "term": "…", "definition": "…", "match": ["other spellings", …] }` (`match` is optional). On each page, the first mention of a term inside `[data-glossary-scope]` becomes a pop-up automatically. The six structure pages have this attribute on their main text; add it to other text that should get pop-ups.
+- Labelled diagrams go in `images/`, replacing the `.diagram-frame` placeholder in `#diagram`, with the source credited underneath. Arjun chose "clickable diagrams" (tap a label to highlight it and show his note); build that when his diagrams arrive.
+- Feedback: when Arjun has made his form, embed it as an `<iframe>` in place of the `.form-frame` placeholder on `feedback.html`.
+- `js/brain3d.js` builds the 3D brain in code (no model file). If WebGL is missing or slow, the clickable 2D map underneath stays in place. Add `?software3d` to the address to force 3D when testing. `js/vendor/three.min.js` is a trimmed three.js build: see `js/vendor/README.md`.
+- Page transitions: `@view-transition` in `css/style.css`, plus a `pagereveal` script in each page's `<head>` that slides forward or back along the lobe order. Turned off by "Reduce motion".
+- Visitors' accessibility settings are saved in the browser (`localStorage` key `tbe-settings`) and applied by the first script in each page's `<head>`.
+
 ## Privacy (Arjun is under 18; the site and repo are public)
 - Only Arjun's first name, unless he decides otherwise. No family members' names, addresses, phone numbers, personal emails, school timetable, or photos of other people without their consent.
 - `<meta name="robots" content="noindex">` keeps the site out of search engines; people reach it by its link. Remove it only if Arjun asks.
