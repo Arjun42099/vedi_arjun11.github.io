@@ -3,7 +3,7 @@
   "private": true,
   "description": "Personal Project website: static site, hosted on GitHub Pages",
   "config": {
-    "basePath": "/"
+    "basePath": "/vedi_arjun11.github.io/"
   },
   "scripts": {
     "check": "node scripts/check-site.cjs"

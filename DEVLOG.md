@@ -12,6 +12,13 @@ Useful for the process journal, and for acknowledging AI help in the report.
 - **Placeholder text by Claude still on the site:** list, or "none"
 -->
 
+## 2026-12-17 — Published to Arjun's GitHub
+- **Asked for:** put the starter site on Arjun's own GitHub repository, `Arjun42099/vedi_arjun11.github.io`.
+- **Changed:** site uploaded to the repository; address settings for its GitHub Pages folder (`/vedi_arjun11.github.io/`).
+- **Arjun's decisions:** none yet.
+- **Done by:** Claude (AI)
+- **Placeholder text by Claude still on the site:** holding page and 404 page wording.
+
 ## 2026-12-17 — Starter design and hosting set-up
 - **Asked for:** a free, public website host and a starting design, requested on Arjun's behalf by a parent. Arjun will supply all the text; Claude does the design.
 - **Changed:** site structure; holding page ("Coming soon"); 404 page; design foundations (colour palette, Plus Jakarta Sans font, type scale, light and dark mode); automatic checks (`npm run check`).

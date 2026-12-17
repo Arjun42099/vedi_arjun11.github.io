@@ -2,7 +2,7 @@
 
 A website for an MYP Personal Project: plain HTML, CSS and JavaScript, hosted free on GitHub Pages.
 
-**Live site:** _(added once published)_
+**Live site:** https://arjun42099.github.io/vedi_arjun11.github.io/
 
 ## How it works
 - The website is `index.html`, `404.html` and the `css/`, `js/`, `fonts/`, `images/` folders. Every change pushed to `main` is live within about a minute.
