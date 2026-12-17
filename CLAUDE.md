@@ -45,9 +45,10 @@ A student's website for the IB MYP Personal Project. **Arjun** is the student an
 - `<meta name="robots" content="noindex">` keeps the site out of search engines; people reach it by its link. Remove it only if Arjun asks.
 
 ## Hosting
-- GitHub Pages user site: repo `Arjun42099/Arjun42099.github.io` (formerly `vedi_arjun11.github.io`), published from branch `main`, root folder.
-- Live site: https://arjun42099.github.io/
-- The site is at the root of the address, so `<base href>` in `404.html` and `config.basePath` in `package.json` are both `/`. If the repo is ever renamed to anything else, the site moves into a sub-folder `/<repo-name>/`: update both.
+- GitHub Pages project site: repo `Arjun42099/vedi_arjun11.github.io`, published from branch `main`, root folder.
+- Live site: https://arjun42099.github.io/vedi_arjun11.github.io/
+- The site lives in the sub-folder `/vedi_arjun11.github.io/`: that is `config.basePath` in `package.json` and the `<base href>` in `404.html`.
+- If the repo is renamed to `Arjun42099.github.io`, the address becomes https://arjun42099.github.io/: the 404 page already adapts; set `basePath` to `/` and update the links here and in `README.md`.
 
 ## Academic integrity
 The IB requires AI help to be acknowledged. `DEVLOG.md` records what Arjun asked for and what Claude did; remind him he can cite it in his report.
