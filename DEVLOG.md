@@ -20,7 +20,7 @@ Useful for the process journal, and for acknowledging AI help in the report.
 
   > I was thinking for the lobes, smooth ways to transition between the pages would be nice, like maybe at the end of the page for frontal lobe there is a button that says something like move on or move forward and it sends you to the temporal lobe, to make the lobes feel more connected, and separate the cerebellum and brainstem a bit more.
 - **Changed:**
-  - **Home page** (`index.html`): introduction, then a large 3D brain the visitor can turn, zoom and click; each part opens its page. Labels, a legend, reset, auto-turn and zoom buttons. If a device can't show 3D, a clickable 2D brain map is shown instead.
+  - **Home page** (`index.html`): introduction, then a large 3D brain the visitor can turn, zoom and click; each part opens its page. Labels (which move apart so they never overlap on small screens), a legend, reset, auto-turn and zoom buttons. If a device can't show 3D, a clickable 2D brain map is shown instead.
   - **Six structure pages**, one per part, each with the sections Anatomy, Location, Interactions with other parts, Disease spotlight, Labelled diagram and Test yourself, plus a small brain map showing where the part is.
   - **The lobe journey:** frontal → temporal → parietal → occipital. Each lobe page shows "Lobe N of 4" and ends with a large "Move on" button to the next lobe; the last lobe ends the journey. Pages slide forward or back as you move along the journey (in browsers that support it; off when "Reduce motion" is on).
   - **Cerebellum and brainstem** set apart as "Beyond the cerebrum": their own section on the home page and in the menu, a dark page style, and no journey chain.

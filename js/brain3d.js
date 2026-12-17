@@ -696,6 +696,7 @@ function start(stage) {
   function placeLabels() {
     if (labelLayer.classList.contains("is-off")) return;
     const w = view.clientWidth, h = view.clientHeight;
+    const spots = [];
     for (const id in labels) {
       const l = labels[id];
       let best = null, bestDot = -2;
@@ -719,8 +720,27 @@ function start(stage) {
       }
       tmp.copy(best).project(camera);
       const x = (tmp.x * 0.5 + 0.5) * w, y = (-tmp.y * 0.5 + 0.5) * h;
-      l.el.style.transform = `translate(${x}px, ${y}px)`;
-      l.el.classList.toggle("is-hidden", !visible || x < 60 || x > w - 70 || y < 64 || y > h - 10);
+      spots.push({
+        el: l.el, x, y, below: l.el.classList.contains("is-below"), bw: l.el.offsetWidth, bh: l.el.offsetHeight,
+        show: visible && x >= 60 && x <= w - 70 && y >= 64 && y <= h - 10,
+      });
+    }
+    // Labels on the same level are nudged sideways so they never overlap (e.g. on narrow phones)
+    const shown = spots.filter((s) => s.show);
+    for (let pass = 0; pass < 3; pass++) {
+      for (let i = 0; i < shown.length; i++) {
+        for (let j = i + 1; j < shown.length; j++) {
+          const a = shown[i], b = shown[j];
+          const ay = a.below ? a.y + 12 : a.y - 12 - a.bh, by = b.below ? b.y + 12 : b.y - 12 - b.bh;
+          if (ay > by + b.bh + 2 || by > ay + a.bh + 2) continue;
+          const push = (a.bw + b.bw) / 2 + 6 - Math.abs(a.x - b.x);
+          if (push > 0) { const dir = a.x <= b.x ? 1 : -1; a.x -= dir * push / 2; b.x += dir * push / 2; }
+        }
+      }
+    }
+    for (const s of spots) {
+      s.el.style.transform = `translate(${s.x}px, ${s.y}px)`;
+      s.el.classList.toggle("is-hidden", !s.show);
     }
   }
 
