@@ -8,6 +8,7 @@ An interactive guide to six major structures of the brain: the four lobes of the
 - **Home:** an introduction and a 3D brain you can turn and click to open each part.
 - **The lobe journey:** frontal → temporal → parietal → occipital lobe, one page each, linked by "Move on" buttons.
 - **Beyond the cerebrum:** the cerebellum and the brainstem, on their own pages.
+- **Labelled diagrams:** select a label to highlight that part of the brain.
 - **Test yourself:** a quiz and a label-the-brain game.
 - **Glossary:** medical words, which also pop up where they appear on the pages.
 - **Accessibility settings:** text size, light or dark colours, easier reading, reduced motion and read aloud.

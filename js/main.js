@@ -274,7 +274,7 @@
     scopes.forEach(function (scope) {
       var walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT, {
         acceptNode: function (n) {
-          return n.parentElement.closest("a, button, h1, h2, h3, h4, .term, .quiz, noscript, script, strong") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+          return n.parentElement.closest("a, button, h1, h2, h3, h4, .term, .quiz, noscript, script, strong, svg") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
         },
       });
       var nodes = [];

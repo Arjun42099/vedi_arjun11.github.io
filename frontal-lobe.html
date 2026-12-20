@@ -39,6 +39,7 @@
   </script>
   <script src="js/main.js" defer></script>
   <script src="js/quiz.js" defer></script>
+  <script src="js/diagram.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -184,10 +185,64 @@
           </section>
           <section id="diagram" aria-labelledby="diagram-title">
             <h2 id="diagram-title"><span class="section-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m6.5 16 3.5-3.5 3 3 2.2-2.2 2.8 2.7"/><circle cx="9" cy="9" r="1.5"/></svg></span>Labelled diagram</h2>
-            <figure class="diagram-frame">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m6.5 16 3.5-3.5 3 3 2.2-2.2 2.8 2.7"/><circle cx="9" cy="9" r="1.5"/></svg>
-              <p><strong>Labelled diagram coming soon.</strong></p>
-              <p>Placeholder: Arjun’s labelled diagram of the frontal lobe will go here. You will be able to click the labels to learn about each smaller part.</p>
+            <figure class="ldiagram" data-diagram style="--label-edge: 30.71%; --crop: 47.37%; --zoom: 147.37%">
+              <div class="ldiagram__stage">
+                <svg class="brain-map ldiagram__svg" viewBox="-150 20 560 304" role="img" aria-labelledby="dg-frontal-title">
+                <title id="dg-frontal-title">The left side of the brain. In the frontal lobe, four parts are labelled: premotor cortex, motor cortex, prefrontal cortex and Broca's Area.</title>
+                <defs><clipPath id="dg-frontal-clip"><path d="M46,146 C40,90 110,34 226,33 C214,74 210,118 199,163 C188,168 175,173 160,178 C130,182 90,180 70,172 C56,166 48,158 46,146 Z"/></clipPath></defs>
+                <g class="brain-map__part is-dim" data-part="brainstem" style="--c: var(--brainstem)"><path class="brain-map__shape" d="M222,210 C213,221 207,236 209,250 C211,263 221,271 227,283 L231,318 L254,318 L256,285 C258,271 268,259 270,244 L268,210 Z"/><path class="brain-map__groove" d="M211,242 C226,238 250,238 268,242"/><path class="brain-map__groove" d="M211,256 C226,252 248,252 266,256"/></g>
+                <g class="brain-map__part is-dim" data-part="cerebellum" style="--c: var(--cerebellum)"><path class="brain-map__shape" d="M254,222 C256,199 296,190 339,195 C370,198 390,214 386,240 C382,265 346,281 305,277 C276,274 252,257 254,222 Z"/><path class="brain-map__groove" d="M266,224 C292,212 334,212 378,222"/><path class="brain-map__groove" d="M262,240 C294,230 338,230 382,240"/><path class="brain-map__groove" d="M268,256 C298,248 338,248 374,256"/><path class="brain-map__groove" d="M284,269 C306,265 334,265 358,269"/></g>
+                <g class="brain-map__part is-dim" data-part="parietal" style="--c: var(--parietal)"><path class="brain-map__shape" d="M226,33 C262,32 296,36 318,46 C326,80 334,118 337,150 C310,146 285,138 262,140 C242,148 220,154 199,163 C210,118 214,74 226,33 Z"/><path class="brain-map__groove" d="M240,42 C232,76 228,112 222,150"/><path class="brain-map__groove" d="M244,100 C266,92 290,94 318,106"/><path class="brain-map__groove" d="M262,62 C276,70 292,72 312,66"/><path class="brain-map__groove" d="M268,128 C286,122 306,126 326,132"/></g>
+                <g class="brain-map__part is-dim" data-part="occipital" style="--c: var(--occipital)"><path class="brain-map__shape" d="M318,46 C358,62 392,106 394,156 C394,180 372,198 348,205 C345,190 340,172 337,150 C334,118 326,80 318,46 Z"/><path class="brain-map__groove" d="M344,86 C358,106 368,130 371,160"/><path class="brain-map__groove" d="M338,128 C350,150 356,170 354,192"/><path class="brain-map__groove" d="M352,74 C368,86 380,104 386,126"/></g>
+                <g class="brain-map__part is-dim" data-part="temporal" style="--c: var(--temporal)"><path class="brain-map__shape" d="M160,178 C175,173 188,168 199,163 C220,154 242,148 262,140 C285,138 310,146 337,150 C340,172 345,190 348,205 C300,222 230,228 185,222 C160,219 138,212 140,199 C142,186 150,180 160,178 Z"/><path class="brain-map__groove" d="M176,196 C210,188 250,176 300,168 C314,166 326,168 334,172"/><path class="brain-map__groove" d="M190,212 C230,208 272,200 336,190"/><path class="brain-map__groove" d="M160,192 C168,190 174,190 180,190"/></g>
+                <g clip-path="url(#dg-frontal-clip)">
+                  <path class="ldiagram__region" data-region="prefrontal" style="--rc: var(--rg-1)" d="M46,146 C40,90 110,34 226,33 C214,74 210,118 199,163 C188,168 175,173 160,178 C130,182 90,180 70,172 C56,166 48,158 46,146 Z"/>
+                  <path class="ldiagram__region" data-region="premotor" style="--rc: var(--rg-2)" d="M188,16 C180,58 174,96 168,124 C188,121 208,116 236,110 L236,16 Z"/>
+                  <path class="ldiagram__region" data-region="broca" style="--rc: var(--rg-4)" d="M138,152 C137,134 151,122 171,120 C184,118.5 196,117 206,115 L206,198 L136,198 Z"/>
+                  <path class="ldiagram__region" data-region="motor" style="--rc: var(--rg-3)" d="M216,16 C207,64 200,112 189,168 L187,200 L240,200 L240,16 Z"/>
+                </g>
+                <path class="ldiagram__groove" d="M66,112 C96,84 140,70 192,66"/><path class="ldiagram__groove" d="M74,142 C108,124 150,114 196,108"/>
+                <path class="ldiagram__outline" d="M46,146 C40,90 110,34 226,33 C214,74 210,118 199,163 C188,168 175,173 160,178 C130,182 90,180 70,172 C56,166 48,158 46,146 Z"/>
+                <g class="ldiagram__lines" aria-hidden="true">
+                  <g class="ldiagram__line" data-region="premotor"><path d="M26,60 L193,62"/><circle cx="193" cy="62" r="2.8"/></g>
+                  <g class="ldiagram__line" data-region="motor"><path d="M26,96 L207,98"/><circle cx="207" cy="98" r="2.8"/></g>
+                  <g class="ldiagram__line" data-region="prefrontal"><path d="M26,132 L104,132"/><circle cx="104" cy="132" r="2.8"/></g>
+                  <g class="ldiagram__line" data-region="broca"><path d="M26,168 L166,152"/><circle cx="166" cy="152" r="2.8"/></g>
+                </g>
+                <g class="ldiagram__badges" aria-hidden="true">
+                  <g class="ldiagram__badge" data-region="premotor" style="--rc: var(--rg-2)"><circle cx="193" cy="62" r="11"/><text x="193" y="62">1</text></g>
+                  <g class="ldiagram__badge" data-region="motor" style="--rc: var(--rg-3)"><circle cx="207" cy="98" r="11"/><text x="207" y="98">2</text></g>
+                  <g class="ldiagram__badge" data-region="prefrontal" style="--rc: var(--rg-1)"><circle cx="104" cy="132" r="11"/><text x="104" y="132">3</text></g>
+                  <g class="ldiagram__badge" data-region="broca" style="--rc: var(--rg-4)"><circle cx="166" cy="152" r="11"/><text x="166" y="152">4</text></g>
+                </g>
+                </svg>
+                <ul class="ldiagram__labels">
+                <li><button class="ldiagram__label" type="button" data-region="premotor" aria-pressed="false" style="--rc: var(--rg-2); --top: 13.16%"><span class="ldiagram__num" aria-hidden="true">1</span> <span>premotor cortex</span></button></li>
+                <li><button class="ldiagram__label" type="button" data-region="motor" aria-pressed="false" style="--rc: var(--rg-3); --top: 25.00%"><span class="ldiagram__num" aria-hidden="true">2</span> <span>motor cortex</span></button></li>
+                <li><button class="ldiagram__label" type="button" data-region="prefrontal" aria-pressed="false" style="--rc: var(--rg-1); --top: 36.84%"><span class="ldiagram__num" aria-hidden="true">3</span> <span>prefrontal cortex</span></button></li>
+                <li><button class="ldiagram__label" type="button" data-region="broca" aria-pressed="false" style="--rc: var(--rg-4); --top: 48.68%"><span class="ldiagram__num" aria-hidden="true">4</span> <span>Broca's Area</span></button></li>
+                </ul>
+              </div>
+              <div class="ldiagram__notes" aria-live="polite">
+              <p class="ldiagram__prompt">Select a label to highlight that part of the frontal lobe.</p>
+              <div class="ldiagram__note" data-note="premotor" hidden>
+                <h3>premotor cortex</h3>
+                <p class="placeholder"><strong>Placeholder:</strong> Arjun’s note about the premotor cortex will go here.</p>
+              </div>
+              <div class="ldiagram__note" data-note="motor" hidden>
+                <h3>motor cortex</h3>
+                <p class="placeholder"><strong>Placeholder:</strong> Arjun’s note about the motor cortex will go here.</p>
+              </div>
+              <div class="ldiagram__note" data-note="prefrontal" hidden>
+                <h3>prefrontal cortex</h3>
+                <p class="placeholder"><strong>Placeholder:</strong> Arjun’s note about the prefrontal cortex will go here.</p>
+              </div>
+              <div class="ldiagram__note" data-note="broca" hidden>
+                <h3>Broca's Area</h3>
+                <p class="placeholder"><strong>Placeholder:</strong> Arjun’s note about Broca’s area will go here.</p>
+              </div>
+              </div>
+              <figcaption>The frontal lobe, seen from the left. Diagram drawn for this website.</figcaption>
             </figure>
           </section>
           <section id="test" aria-labelledby="test-title">

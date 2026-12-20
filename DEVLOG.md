@@ -12,6 +12,18 @@ Useful for the process journal, and for acknowledging AI help in the report.
 - **Placeholder text by Claude still on the site:** list, or "none"
 -->
 
+## 2026-12-20 — Clickable labelled diagram of the frontal lobe
+- **Asked for (Arjun):** "Here is the labelled diagram for the frontal lobe. I got this from the website: https://www.simplypsychology.org/anatomy-of-the-brain.html" (with the image "Frontal lobe substructures").
+- **Changed:**
+  - The Simply Psychology image itself is not on the site. It is their own artwork, and a licence allowing reuse on another public website could not be confirmed (Claude could not open their site from its cloud computer).
+  - Instead, Claude drew an original diagram in the website's style, with the same four labels in the same order: premotor cortex, motor cortex, prefrontal cortex, Broca's Area. Selecting a label, or that part of the drawing, highlights it and shows a note. On phones, the parts are numbered and the labels sit under the drawing.
+  - New files: `js/diagram.js` (the clicking); styles in `css/style.css`; the labels saved in `content/frontal-lobe.txt`.
+  - Glossary pop-ups no longer link words inside drawings, and "Cerebral cortex" now matches only "cerebral cortex" (not "cortex" on its own, which split names like "premotor cortex").
+- **Arjun's decisions:** the four labels, from the diagram he chose.
+- **Done by:** Claude (AI)
+- **Waiting for Arjun:** a short note for each label; whether he prefers this drawing or wants to ask Simply Psychology for permission to use theirs.
+- **Placeholder text by Claude still on the site:** the four diagram notes; "Select a label to highlight that part of the frontal lobe."; the caption "The frontal lobe, seen from the left. Diagram drawn for this website."; the drawing's description for screen readers.
+
 ## 2026-12-20 — "ridges" changed to "grooves"
 - **Asked for (Arjun):** "change it", in reply to Claude's note that sulci are usually called grooves, not ridges.
 - **Changed:** in the cerebrum introduction, "ridges/pits called sulci" is now "grooves/pits called sulci" (`content/home.txt` and `index.html`). The word "grooves" was Claude's suggestion, accepted by Arjun.
