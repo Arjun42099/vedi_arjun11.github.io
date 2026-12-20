@@ -280,27 +280,35 @@
       var nodes = [];
       while (walker.nextNode()) nodes.push(walker.currentNode);
       nodes.forEach(function (node) {
-        items.forEach(function (it) {
-          if (done[it.t.term] || !node.parentNode) return;
-          var m = it.re.exec(node.nodeValue);
-          if (!m) return;
-          done[it.t.term] = true;
-          var after = node.splitText(m.index);
-          after.nodeValue = after.nodeValue.slice(m[0].length);
-          var btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "term";
-          btn.textContent = m[0];
-          btn.setAttribute("aria-expanded", "false");
-          btn.setAttribute("aria-haspopup", "dialog");
-          btn.addEventListener("click", function () {
-            if (popTrigger === btn) closePop(); else openPop(btn, it.t, ui);
+        // Link the earliest word in this text first, then carry on with the rest of the text
+        while (node && node.parentNode) {
+          var best = null;
+          items.forEach(function (it) {
+            if (done[it.t.term]) return;
+            var m = it.re.exec(node.nodeValue);
+            if (m && (!best || m.index < best.m.index)) best = { it: it, m: m };
           });
-          node.parentNode.insertBefore(btn, after);
+          if (!best) break;
+          done[best.it.t.term] = true;
+          var after = node.splitText(best.m.index);
+          after.nodeValue = after.nodeValue.slice(best.m[0].length);
+          node.parentNode.insertBefore(makeTerm(best.m[0], best.it.t, ui), after);
           node = after;
-        });
+        }
       });
     });
+  }
+  function makeTerm(text, term, ui) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "term";
+    btn.textContent = text;
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-haspopup", "dialog");
+    btn.addEventListener("click", function () {
+      if (popTrigger === btn) closePop(); else openPop(btn, term, ui);
+    });
+    return btn;
   }
 
   /* ---------- 5. "On this page": highlight the section being read ---------- */

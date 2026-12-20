@@ -12,6 +12,17 @@ Useful for the process journal, and for acknowledging AI help in the report.
 - **Placeholder text by Claude still on the site:** list, or "none"
 -->
 
+## 2026-12-20 — Arjun's introduction to the cerebrum
+- **Asked for (Arjun):** "This is for the introduction to the cerebrum/cerebral cortex:" followed by his text, saved unchanged in `content/home.txt`. He also asked whether he can send text and diagrams one block at a time (yes).
+- **Changed:**
+  - Home page, "The lobe journey" section: his introduction replaces the placeholder. On wide screens it sits beside the heading, with a thin bar in the four lobe colours. It is split into three paragraphs to make it easier to read on screens; no words were changed.
+  - Glossary pop-ups now work in this text ("Cerebral Cortex", "cerebrum", "neurons"; definitions still placeholders). The placeholder glossary word "Cortex" is now "Cerebral cortex", and "Neuron" also matches "neurons".
+  - Fix: the pop-up is always on the first mention of a glossary word.
+- **Arjun's decisions:** the text (`content/home.txt`). Claude placed it where the cerebrum introduction placeholder was.
+- **Done by:** Claude (AI)
+- **Noted, not changed:** Claude pointed out that "ridges" usually describes gyri, while sulci are usually called grooves. Arjun decides whether to change it.
+- **Placeholder text by Claude still on the site:** as listed on 2026-12-17, except the cerebrum introduction; the glossary word "Cortex" is renamed "Cerebral cortex".
+
 ## 2026-12-17 — The Brain Explained: the full website
 - **Asked for (Arjun, in his words):**
   > In my project, I have researched about 6 different major structures of the brain, including the 4 lobes of the cerebrum, cerebellum, and the brainstem. The research for each parts includes things like the structures anatomy, location, interaction with other parts, and i have selected 1 major/interesting disease that affects each structure. In the website, I want a home page with an introduction, and if possible, I was thinking if we could have a nice large 3D interactive brain model, where users click on a structure listed above, and get sent to that respective page to read about it. For the other pages, I want a page on the cerebellum, one on brainstem, and I am unsure how to divide up the lobes, because the amount of information on one lobe is not much less than that of cerebellum, so maybe 2 pages with 2 lobes in each. And in each of those pages, would go my research and information that I will send to you once I am fully finished with it, but for now maybe you could add some short placeholder texts/paragraphs. In each page, a labelled diagram of each structure containing labels for the minor structures i have talked about within the major structures, for example broca's area, and in the diagram, broca's area would be labelled, but we can get to that later, especially because I already have some that I have found. Myabe an about page could be good so just add that in for now and I will tell you what to add in there, we can change it later. The website I want it to be educational, informative, accessible, and interactive. I am not sure about what colours would help with that though, but also think of it as a medical website. Other interactive elements will be a quiz, which I will create the questions and answers and you can create the format and add it where appropriate. A feedback form sounds good too, but if you can give suggestions on other interactive elements that would be very nice.

@@ -575,6 +575,24 @@ a.brain-map__part:focus-visible .brain-map__shape { stroke: var(--focus-ring, #f
 .section-head h2 { margin-bottom: var(--space-3); }
 .section-head .placeholder { margin-top: var(--space-4); }
 
+/* Section introduction written by Arjun, beside the heading on wide screens */
+.section-head--split { max-width: none; display: grid; gap: var(--space-3) var(--space-7); }
+.section-head--split h2 { margin-bottom: 0; }
+@media (min-width: 64rem) {
+  .section-head--split { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); align-items: start; }
+  .section-head--split .section-head__title { position: sticky; top: calc(var(--header-h) + var(--space-5)); }
+}
+.intro-text { position: relative; max-width: 46rem; padding-left: var(--space-4); }
+@media (min-width: 40rem) { .intro-text { padding-left: var(--space-5); } }
+.intro-text::before {
+  /* the four lobe colours, in journey order */
+  content: ""; position: absolute; left: 0; top: 0.4em; bottom: 0.4em; width: 4px; border-radius: 4px;
+  background: linear-gradient(var(--frontal) 0 25%, var(--temporal) 25% 50%, var(--parietal) 50% 75%, var(--occipital) 75% 100%);
+}
+.intro-text p { margin: 0 0 var(--space-4); color: var(--ink); font-size: var(--step-0); line-height: 1.7; }
+.intro-text p:first-child { font-size: clamp(1.08rem, 1.03rem + 0.25vw, 1.22rem); line-height: 1.6; }
+.intro-text p:last-child { margin-bottom: 0; }
+
 /* Lobe journey cards (home) */
 .journey-track { position: relative; display: grid; gap: var(--space-4); list-style: none; margin: 0; padding: 0; counter-reset: lobe; }
 .journey-card { position: relative; }
