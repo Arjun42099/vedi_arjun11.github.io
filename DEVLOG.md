@@ -12,6 +12,13 @@ Useful for the process journal, and for acknowledging AI help in the report.
 - **Placeholder text by Claude still on the site:** list, or "none"
 -->
 
+## 2026-12-20 — "ridges" changed to "grooves"
+- **Asked for (Arjun):** "change it", in reply to Claude's note that sulci are usually called grooves, not ridges.
+- **Changed:** in the cerebrum introduction, "ridges/pits called sulci" is now "grooves/pits called sulci" (`content/home.txt` and `index.html`). The word "grooves" was Claude's suggestion, accepted by Arjun.
+- **Arjun's decisions:** approved the change.
+- **Done by:** Claude (AI)
+- **Placeholder text by Claude still on the site:** unchanged.
+
 ## 2026-12-20 — Arjun's introduction to the cerebrum
 - **Asked for (Arjun):** "This is for the introduction to the cerebrum/cerebral cortex:" followed by his text, saved unchanged in `content/home.txt`. He also asked whether he can send text and diagrams one block at a time (yes).
 - **Changed:**
